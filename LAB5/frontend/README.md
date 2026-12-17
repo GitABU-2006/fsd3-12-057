@@ -22,7 +22,7 @@
 - we can import only if that particular component is exported 
 
 
-# US() 
+# Use() 
 it is function of react package that will manage page static update on page on (html) of any thing like button click , validation error 
 
 it return two things 
@@ -37,4 +37,7 @@ it return two things
 
 `const [error , setError] = useState() ;`
 
-`const [loading , setLoading] = useState() ; `
+`const [loading , setLoading] = useState() `
+
+# UseEffect()
+- it is a function in react pacjage that will automatically execute some codes after page load it also contains a dependency array that will tell how many times use effect will execute if it is blank then it execute only onse 
